@@ -1,4 +1,4 @@
-# Ex.07 Restaurant Website
+# Ex.05 Restaurant Website
 ## Date:02-12-2026
 ## Name: Adithya RN
 ## Reference no: 26002545
