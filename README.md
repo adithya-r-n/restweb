@@ -30,6 +30,7 @@ Publish the website in the given URL.
 
 ## PROGRAM:
 home.html
+```
 <html>
 <head>
     <title>STAR Restaurant</title>
@@ -66,8 +67,10 @@ home.html
 
 </body>
 </html>
+```
 
 menu.html
+```
 <html>
 <head>
     <title>STAR Restaurant Menu</title>
@@ -144,8 +147,10 @@ menu.html
 
 </body>
 </html>
+```
 
 contact.html
+```
 <html>
 <head>
     <title>Contact Us</title>
@@ -195,8 +200,10 @@ contact.html
 
 </body>
 </html>
+```
 
 admin.html
+```
 <html>
 <head>
     <title>STAR Restaurant - Admin Panel</title>
@@ -256,9 +263,10 @@ admin.html
 
 </body>
 </html>
+```
 
 style.css
-
+```
 
 
 body {
@@ -373,7 +381,7 @@ footer {
     font-size: 14px;
 }
 
-
+```
 ## OUTPUT:
 <img width="1916" height="1020" alt="Screenshot 2026-12-02 135601" src="https://github.com/user-attachments/assets/c89b9b9c-3fae-4484-aed7-6fa7aaf8a6f1" />
 <img width="1917" height="1012" alt="Screenshot 2026-12-02 135615" src="https://github.com/user-attachments/assets/d8a6720d-9a9c-41c6-8130-0dc1867dfd9d" />
